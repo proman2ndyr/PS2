@@ -1,9 +1,0 @@
-OpenPath | TF27-011
-Accessible urban mobility
-
-A route planner ranks walking paths by kerb height and current lift availability. Reports from travellers expire until a local moderator verifies the change.
-
-Demonstration
-Close a station lift and request a step-free alternative.
-
-This is a fictional submission for testing.

@@ -1,8 +1,0 @@
-.env
-.git
-var
-node_modules
-*.sqlite*
-docs
-tests
-tools

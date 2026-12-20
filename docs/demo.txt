@@ -1,6 +1,0 @@
-1. Choose a role — Use a registered email and a single-use verification code. The local demo shows the code on screen.
-2. Rank time slots — The CardioFive leader chooses preferred times. The list is private and can be revised before the deadline.
-3. Collect availability — The organizer can check who responded and remind only those still missing.
-4. Review a proposal — Review suggestions for teams and their judges. CareLoop needs manual confirmation. A conflicting batch is rejected in full.
-5. See scheduled calls — Dr. Rao can open the meeting details. Calendar and emails are simulated in this tour.
-Verified Meeting scheduling. Demo database will be removed.

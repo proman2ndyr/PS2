@@ -1,9 +1,0 @@
-CityStep | TF27-013
-Accessible urban mobility
-
-A campus navigation tool maps ramps and accessible entrances. Travellers can save an accessible route for offline use.
-
-Demonstration
-Compare the shortest route with an accessible route.
-
-This is a fictional submission for testing.

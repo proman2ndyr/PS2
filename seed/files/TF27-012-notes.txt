@@ -1,9 +1,0 @@
-RainMesh | TF27-012
-Neighbourhood flood alerts
-
-A network of drain sensors highlights neighbourhood risk on a map. Readings carry timestamps so a failed station can be separated from a genuinely dry area.
-
-Demonstration
-Replay a storm while taking one station offline.
-
-This is a fictional submission for testing.
