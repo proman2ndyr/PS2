@@ -1,0 +1,19 @@
+{
+  "name": "techfiesta-ps02",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Meeting scheduling | PICT TechFiesta 2027",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js --preview",
+    "test": "node --test tests/calendar.test.js tests/schedule.test.js",
+    "load": "node tests/load.js",
+    "migrate": "node server.js --migrate",
+    "seed": "node server.js --seed",
+    "demo": "node tools/demo.js"
+  }
+}

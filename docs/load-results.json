@@ -1,0 +1,136 @@
+{
+  "product": "Meeting scheduling",
+  "runtime": "v24.24.0",
+  "platform": "linux x64",
+  "availableCPUs": 9,
+  "users": 1000,
+  "peakRequestSockets": 1000,
+  "peakStreams": 1000,
+  "total": 12000,
+  "failed": 0,
+  "bytes": 89947819,
+  "ms": 45296,
+  "requestsPerSecond": 265,
+  "waves": [
+    {
+      "name": "OTP request (simulated mail)",
+      "count": 1000,
+      "errors": 0,
+      "ms": 13565,
+      "p50": 11230,
+      "p95": 11721,
+      "p99": 12074,
+      "max": 12092
+    },
+    {
+      "name": "Verify and issue cookie",
+      "count": 1000,
+      "errors": 0,
+      "ms": 615,
+      "p50": 309,
+      "p95": 447,
+      "p99": 462,
+      "max": 465
+    },
+    {
+      "name": "Open change stream",
+      "count": 1000,
+      "errors": 0,
+      "ms": 1386,
+      "p50": 538,
+      "p95": 1259,
+      "p99": 1266,
+      "max": 1270
+    },
+    {
+      "name": "Session identity",
+      "count": 1000,
+      "errors": 0,
+      "ms": 921,
+      "p50": 545,
+      "p95": 552,
+      "p99": 607,
+      "max": 610
+    },
+    {
+      "name": "Assigned teams",
+      "count": 1000,
+      "errors": 0,
+      "ms": 1538,
+      "p50": 800,
+      "p95": 1271,
+      "p99": 1309,
+      "max": 1315
+    },
+    {
+      "name": "Private availability and calendar",
+      "count": 1000,
+      "errors": 0,
+      "ms": 1078,
+      "p50": 683,
+      "p95": 977,
+      "p99": 999,
+      "max": 1004
+    },
+    {
+      "name": "Submit availability",
+      "count": 1000,
+      "errors": 0,
+      "ms": 869,
+      "p50": 338,
+      "p95": 755,
+      "p99": 816,
+      "max": 838
+    },
+    {
+      "name": "Verify availability saved",
+      "count": 1000,
+      "errors": 0,
+      "ms": 1601,
+      "p50": 703,
+      "p95": 1356,
+      "p99": 1399,
+      "max": 1403
+    },
+    {
+      "name": "Team profile",
+      "count": 1000,
+      "errors": 0,
+      "ms": 8709,
+      "p50": 3562,
+      "p95": 8390,
+      "p99": 8636,
+      "max": 8666
+    },
+    {
+      "name": "Protected slide",
+      "count": 1000,
+      "errors": 0,
+      "ms": 12133,
+      "p50": 11485,
+      "p95": 11982,
+      "p99": 11987,
+      "max": 11994
+    },
+    {
+      "name": "Return to dashboard",
+      "count": 1000,
+      "errors": 0,
+      "ms": 1643,
+      "p50": 801,
+      "p95": 1371,
+      "p99": 1422,
+      "max": 1433
+    },
+    {
+      "name": "Logout",
+      "count": 1000,
+      "errors": 0,
+      "ms": 1175,
+      "p50": 646,
+      "p95": 875,
+      "p99": 941,
+      "max": 947
+    }
+  ]
+}
